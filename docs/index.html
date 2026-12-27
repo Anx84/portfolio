@@ -68,15 +68,16 @@ section{padding-block:clamp(52px,8vw,92px)}
 <li>Telemetry and telecommands between simulator and Yamcs, as CCSDS packets with ECSS PUS-C headers</li>
 <li>Models of orbit and eclipse, power, temperature, attitude, payload, communications and onboard computer</li>
 <li>All six housekeeping packets, decoded in Yamcs with units, limits and alarms</li>
-<li>Two telecommands: a connection test and a spacecraft mode change, which refuses illegal transitions</li>
-<li>Onboard battery protection that acts without waiting for the ground</li></ul></div>
+<li>Seven telecommands: a connection test, a spacecraft mode change that refuses illegal transitions, and five that manage the onboard packet stores</li>
+<li>Onboard battery protection that acts without waiting for the ground</li>
+<li>Contact windows: the link exists only during passes over Sicily</li>
+<li>Onboard packet storage (PUS service 15): housekeeping and events are recorded out of contact, and the operator requests them during a pass</li></ul></div>
 <div><h3>Still to build</h3><ul>
-<li>Contact windows, so the link exists only during passes over Sicily</li>
-<li>Onboard packet storage and time-tagged commands (PUS services 15 and 11)</li>
+<li>Time-tagged commands (PUS service 11), to run an imaging plan out of contact</li>
 <li>Operations displays for the mission data</li>
 <li>Flight Operations Plan: five nominal and three contingency procedures</li>
 <li>A simulation campaign with injected failures to diagnose and recover</li></ul>
-<p style="color:var(--soft);margin-top:18px">Status of 23 December 2026. Completion is expected in late January 2027.</p></div></div>
+<p style="color:var(--soft);margin-top:18px">Status of 27 December 2026. Completion is expected in late January 2027.</p></div></div>
 </div></section>
 
 <style>
