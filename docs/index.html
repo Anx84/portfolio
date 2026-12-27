@@ -104,6 +104,51 @@ figure{margin:34px 0 0}figure img{width:100%;min-width:760px;height:auto;display
 </div></section>
 
 <style>
+.lost svg{display:block;width:100%;height:auto;margin:14px 0 10px;background:#fff;border:1px solid var(--line)}
+.view{position:absolute;opacity:0}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tabs label{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid var(--ink);cursor:pointer}
+#v1:checked~.tabs [for=v1],#v2:checked~.tabs [for=v2]{background:var(--sea);border-color:var(--sea);color:#fff;font-weight:700}
+#v1:focus-visible~.tabs [for=v1],#v2:focus-visible~.tabs [for=v2]{outline:3px solid var(--sulphur);outline-offset:3px}
+#v1:checked~.scroll .rec{display:none}
+.no{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 40px;padding:16px 0;border-top:1px solid var(--line)}.no b{display:block}
+@media(max-width:700px){.no{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="lost" id="out-of-contact"><div class="w">
+<h2>The failure nobody saw</h2>
+<p class="lead">A satellite is out of reach most of the day. I made the solar array fail at 10:00, eight minutes after a pass ended, with the next contact more than ten hours away.</p>
+<input class="view" type="radio" name="view" id="v1"><input class="view" type="radio" name="view" id="v2" checked>
+<div class="tabs"><label for="v1">Live telemetry only</label><label for="v2">After the download</label></div>
+<div class="scroll"><svg viewBox="0 0 900 330" role="img" aria-label="Battery charge between 9:00 and 22:30. Live telemetry exists only during three short passes. The download recovers the hour and twenty minutes in which the charge crossed 80 and 70 percent.">
+<rect x="95.7" y="20" width="7.9" height="260" fill="#f4d22b" opacity=".55"/><rect x="754.6" y="20" width="6.9" height="260" fill="#f4d22b" opacity=".55"/><rect x="852.5" y="20" width="5.3" height="260" fill="#f4d22b" opacity=".55"/>
+<g stroke="#c5d3d8"><path d="M50 20.0H880"/><path d="M50 57.1H880"/><path d="M50 168.6H880"/><path d="M50 205.7H880"/><path d="M50 242.9H880"/><path d="M50 280.0H880"/></g><path d="M50 94.3H880M50 131.4H880" stroke="#10262f" stroke-dasharray="5 5"/>
+<g text-anchor="end"><text x="43" y="25.0">100</text><text x="43" y="99.3">80</text><text x="43" y="136.4">70</text><text x="43" y="173.6">60</text><text x="43" y="247.9">40</text></g>
+<path d="M50.0 20.6 L53.1 22.4 L56.1 24.2 L59.2 26.0 L62.3 27.8 L65.4 29.7 L68.4 31.4 L71.5 33.3 L74.6 35.1 L77.7 37.5 L80.7 40.0 L83.8 42.5 L86.9 39.8 L90.0 36.2 L93.0 32.6 L96.1 29.1 L99.2 25.5 L102.3 21.9 L105.3 20.0 L108.4 20.0 L111.5 20.1 L114.6 21.9 L117.6 23.7 L120.7 25.5 L123.8 27.3 L126.9 29.1 L129.9 31.0 L133.0 32.7 L136.1 34.6 L139.1 36.4 L142.2 38.2 L145.3 40.0 L148.4 41.8 L151.4 43.6 L154.5 45.4 L157.6 47.2 L160.7 49.0 L163.7 50.8 L166.8 52.6 L169.9 54.5 L173.0 56.3 L176.0 58.7 L179.1 61.2 L182.2 63.8 L185.3 65.7 L188.3 67.5 L191.4 69.3 L194.5 71.1 L197.6 72.9 L200.6 74.7 L203.7 76.5 L206.8 78.4 L209.9 80.2 L212.9 82.0 L216.0 83.8 L219.1 85.6 L222.1 87.4 L225.2 89.2 L228.3 91.0 L231.4 92.8 L234.4 94.6 L237.5 96.4 L240.6 98.3 L243.7 100.0 L246.7 101.9 L249.8 103.7 L252.9 105.5 L256.0 107.3 L259.0 109.1 L262.1 110.9 L265.2 112.7 L268.3 114.5 L271.3 116.3 L274.4 118.9 L277.5 121.4 L280.6 124.0 L283.6 125.8 L286.7 127.6 L289.8 129.4 L292.9 131.2 L295.9 132.0 L299.0 132.6 L302.1 133.2 L305.1 133.9 L308.2 134.5 L311.3 135.2 L314.4 135.8 L317.4 136.4 L320.5 137.1 L323.6 137.7 L326.7 138.3 L329.7 139.0 L332.8 139.6 L335.9 140.3 L339.0 140.9 L342.0 141.5 L345.1 142.2 L348.2 142.8 L351.3 143.4 L354.3 144.1 L357.4 144.7 L360.5 145.3 L363.6 146.0 L366.6 146.6 L369.7 147.3 L372.8 148.7 L375.9 150.1 L378.9 151.4 L382.0 152.0 L385.1 152.7 L388.1 153.3 L391.2 153.9 L394.3 154.6 L397.4 155.2 L400.4 155.8 L403.5 156.5 L406.6 157.1 L409.7 157.7 L412.7 158.4 L415.8 159.0 L418.9 159.7 L422.0 160.3 L425.0 160.9 L428.1 161.6 L431.2 162.2 L434.3 162.8 L437.3 163.4 L440.4 164.1 L443.5 164.7 L446.6 165.4 L449.6 166.0 L452.7 166.6 L455.8 167.3 L458.9 167.9 L461.9 168.5 L465.0 169.2 L468.1 169.9 L471.1 171.2 L474.2 172.6 L477.3 173.9 L480.4 174.6 L483.4 175.2 L486.5 175.8 L489.6 176.4 L492.7 177.1 L495.7 177.7 L498.8 178.4 L501.9 179.0 L505.0 179.6 L508.0 180.3 L511.1 180.9 L514.2 181.5 L517.3 182.2 L520.3 182.8 L523.4 183.5 L526.5 184.1 L529.6 184.7 L532.6 185.4 L535.7 186.0 L538.8 186.6 L541.9 187.3 L544.9 187.9 L548.0 188.5 L551.1 189.1 L554.1 189.8 L557.2 190.4 L560.3 191.1 L563.4 191.7 L566.4 192.5 L569.5 193.9 L572.6 195.3 L575.7 196.5 L578.7 197.1 L581.8 197.8 L584.9 198.4 L588.0 199.0 L591.0 199.7 L594.1 200.3 L597.2 200.9 L600.3 201.6 L603.3 202.2 L606.4 202.9 L609.5 203.5 L612.6 204.1 L615.6 204.7 L618.7 205.4 L621.8 206.0 L624.9 206.6 L627.9 207.3 L631.0 207.9 L634.1 208.6 L637.1 209.2 L640.2 209.8 L643.3 210.5 L646.4 211.1 L649.4 211.7 L652.5 212.4 L655.6 213.0 L658.7 213.6 L661.7 214.3 L664.8 215.2 L667.9 216.6 L671.0 217.9 L674.0 219.0 L677.1 219.7 L680.2 220.3 L683.3 221.0 L686.3 221.6 L689.4 222.2 L692.5 222.9 L695.6 223.5 L698.6 224.1 L701.7 224.8 L704.8 225.4 L707.9 226.0 L710.9 226.7 L714.0 227.3 L717.1 228.0 L720.1 228.6 L723.2 229.2 L726.3 229.9 L729.4 230.5 L732.4 231.1 L735.5 231.8 L738.6 232.4 L741.7 233.1 L744.7 233.7 L747.8 234.3 L750.9 234.9 L754.0 235.6 L757.0 236.2 L760.1 236.8 L763.2 237.8 L766.3 239.2 L769.3 240.6 L772.4 241.6 L775.5 242.2 L778.6 242.9 L781.6 243.5 L784.7 244.1 L787.8 244.8 L790.9 245.4 L793.9 246.1 L797.0 246.7 L800.1 247.3 L803.1 247.9 L806.2 248.6 L809.3 249.2 L812.4 249.8 L815.4 250.5 L818.5 251.1 L821.6 251.8 L824.7 252.4 L827.7 253.0 L830.8 253.7 L833.9 254.3 L837.0 254.9 L840.0 255.6 L843.1 256.2 L846.2 256.8 L849.3 257.5 L852.3 258.1 L855.4 258.8 L858.5 259.4 L861.6 260.4 L864.6 261.8 L867.7 263.2 L870.8 264.2 L873.9 264.8 L876.9 265.4 L880.0 266.1" fill="none" stroke="#8fa6af" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M95.7 29.5 L96.1 29.1 L99.2 25.5 L102.3 21.9 L103.6 21.1 M754.6 235.7 L757.0 236.2 L760.1 236.8 L761.5 237.3 M852.5 258.2 L855.4 258.8 L857.8 259.2" fill="none" stroke="#0f4a61" stroke-width="6"/>
+<g class="rec"><path d="M224.2 88.6 L225.2 89.2 L228.3 91.0 L231.4 92.8 L234.4 94.6 L237.5 96.4 L240.6 98.3 L243.7 100.0 L246.7 101.9 L249.8 103.7 L252.9 105.5 L256.0 107.3 L259.0 109.1 L262.1 110.9 L265.2 112.7 L268.3 114.5 L271.3 116.3 L274.4 118.9 L277.5 121.4 L280.6 124.0 L283.6 125.8 L286.7 127.6 L289.8 129.4 L292.9 131.2 L295.9 132.0 L299.0 132.6 L302.1 133.2 L305.1 133.9 L306.2 134.1" fill="none" stroke="#0f4a61" stroke-width="5"/>
+<circle cx="234.0" cy="94.3" r="7" fill="#10262f"/><text x="248.0" y="86.3">11:59 camera and S-band blocked</text>
+<circle cx="293.2" cy="131.4" r="7" fill="#10262f"/><text x="307.2" y="123.4">12:57 SAFE mode entered</text></g>
+<text x="108.4" y="270">Pass 1</text><text x="750.9" y="42" text-anchor="end">Pass 2</text><text x="849.3" y="42" text-anchor="end">Pass 3</text>
+<text x="749.7" y="250.3" text-anchor="end">41.9% at first contact</text>
+<g text-anchor="middle"><text x="111.5" y="306">10:00</text><text x="234.4" y="306">12:00</text><text x="357.4" y="306">14:00</text><text x="480.4" y="306">16:00</text><text x="603.3" y="306">18:00</text><text x="726.3" y="306">20:00</text><text x="849.3" y="306">22:00</text></g><text x="880" y="324" text-anchor="end">Simulated time, UTC</text></svg></div>
+<p>Battery charge in percent. Yellow bands are the passes, when the link exists. The dotted line is what really happened on board, which only the simulator knows.</p>
+<div class="two" style="margin-top:34px"><div><h3>First run: only the damage is visible</h3>
+<p>At 20:27 the spacecraft came back in SAFE mode with 41.9% charge and no array power. Its two warnings had been sent while nobody could hear them. The ground saw the effect, but not when it started or in what order.</p></div>
+<div><h3>Second run: the ground rebuilds the story</h3>
+<p>I added onboard recording and repeated the same failure. A full download would take 8.9 minutes and the pass lasts 6.8, so I asked for the events first. They gave the times, and I then downloaded only the housekeeping from 11:50 to 13:10: 1528 packets in all, none lost.</p></div></div>
+<figure><div class="scroll"><img src="img/dump-events-recovered.png" width="1752" height="94" alt="Yamcs events list with the two recovered events: SAFE mode entered at 12:57:20, payload switched off at 11:59:30"></div><figcaption>The two recovered events in Yamcs on 27 December, with the times at which they happened on board, more than seven hours before they were received.</figcaption></figure>
+</div></section>
+
+<section class="test"><div class="w">
+<h2>Commands the spacecraft refuses</h2>
+<p class="lead">In a crisis, a wrong command can undo the protection. I tested these cases, and each time the spacecraft leaves its state unchanged and reports the reason.</p>
+<div style="margin-top:30px">
+<div class="no"><div><b>Leave SAFE mode with the battery below 90%</b></div><div>Refused as battery low. Otherwise the operator could restart the units that drained it.</div></div>
+<div class="no"><div><b>Start imaging while the camera is blocked</b></div><div>Refused as power inhibit. The block starts at 80% charge and ends at 85%, so it cannot switch on and off repeatedly.</div></div>
+<div class="no"><div><b>Go straight from imaging to downlink</b></div><div>Refused as an illegal transition. The spacecraft must return to its normal mode first.</div></div>
+<div class="no"><div><b>Ask for a second download during the first</b></div><div>Refused as dump in progress. The first download continues.</div></div>
+</div></div></section>
+
+<style>
 .bars{margin-top:22px}.bars div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}.bars i{display:block;font-style:normal;background:var(--sea);color:#fff;padding:9px 12px;white-space:nowrap}.bars div:first-child i{background:var(--sulphur);color:var(--ink)}
 .docs{list-style:none;padding:0;border-top:1px solid var(--line)}.docs li{border-bottom:1px solid var(--line);margin:0;padding:12px 0}.docs a{font-weight:700}.docs span{display:block;color:var(--soft);font-size:15px}
 </style>
